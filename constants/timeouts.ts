@@ -1,0 +1,10 @@
+export const TIMEOUTS = {
+  TINY: 3_000,
+  SHORT: 8_000,
+  MEDIUM: 20_000,
+  LONG: 45_000,
+  NAVIGATION: 45_000,
+  ACTION: 20_000,
+  TOAST: 15_000,
+  API: 20_000,
+} as const;

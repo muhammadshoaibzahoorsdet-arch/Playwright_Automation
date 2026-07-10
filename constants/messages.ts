@@ -1,0 +1,16 @@
+export const MESSAGES = {
+  REQUIRED_FIELD: 'Required',
+  INVALID_CREDENTIALS: 'Invalid credentials',
+  SUCCESSFULLY_SAVED: 'Successfully Saved',
+  SUCCESSFULLY_UPDATED: 'Successfully Updated',
+  SUCCESSFULLY_DELETED: 'Successfully Deleted',
+  SUCCESSFULLY_ASSIGNED: 'Successfully Assigned',
+  EMAIL_SENT: 'Reset Password link sent successfully',
+  NO_RECORDS_FOUND: 'No Records Found',
+  DELETE_CONFIRM_TITLE: 'Are you sure you want to delete the selected record?',
+  DELETE_CONFIRM_TITLE_PLURAL: 'Are you sure you want to delete the selected records?',
+  TOO_LONG: 'Should not exceed 40 characters',
+  TOO_LONG_1000: 'Should not exceed 1000 characters',
+  INVALID: 'Invalid',
+  UNAUTHORIZED_TITLE: 'Forbidden',
+} as const;

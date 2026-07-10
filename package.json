@@ -1,0 +1,51 @@
+{
+  "name": "orangehrm-playwright-framework",
+  "version": "1.0.0",
+  "description": "Production-ready Playwright + TypeScript automation framework for the OrangeHRM Demo application",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:sanity": "playwright test --grep @sanity",
+    "test:regression": "playwright test --grep @regression",
+    "test:functional": "playwright test --grep @functional",
+    "test:negative": "playwright test --grep @negative",
+    "test:security": "playwright test --grep @security",
+    "test:accessibility": "playwright test --grep @accessibility",
+    "test:parallel": "playwright test --workers=4",
+    "test:serial": "playwright test --workers=1",
+    "report": "playwright show-report reports/html-report",
+    "codegen": "playwright codegen https://opensource-demo.orangehrmlive.com/",
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint . --ext .ts --fix",
+    "format": "prettier --write \"**/*.ts\"",
+    "typecheck": "tsc --noEmit",
+    "install:browsers": "playwright install --with-deps",
+    "clean": "rimraf reports screenshots logs test-results playwright-report"
+  },
+  "keywords": ["playwright", "typescript", "orangehrm", "automation", "e2e"],
+  "author": "SDET / QA Automation",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.7.5",
+    "@typescript-eslint/eslint-plugin": "^8.8.0",
+    "@typescript-eslint/parser": "^8.8.0",
+    "dotenv": "^16.4.5",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.3.3",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.6.3"
+  }
+}
